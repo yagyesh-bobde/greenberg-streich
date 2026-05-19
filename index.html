@@ -1,0 +1,722 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Greenberg Streich Injury Lawyers | Houston Personal Injury Boutique</title>
+<meta name="description" content="A boutique Houston personal injury trial firm. Selective representation, direct attorney contact, five-star Google rating. Call (832) 583-3471 for a confidential case review.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#1a1a1a;
+    --ink-2:#2a2a2a;
+    --ink-deep:#111111;
+    --cream:#f5efe2;
+    --cream-2:#faf6ec;
+    --paper:#ffffff;
+    --sage:#4a5d4a;
+    --sage-2:#5a6d5a;
+    --sage-soft:#8a9d8a;
+    --line:rgba(26,26,26,.10);
+    --line-2:rgba(26,26,26,.18);
+    --muted:#5a5a5a;
+    --muted-2:#7a7a7a;
+    --shadow:0 30px 60px -30px rgba(0,0,0,.30);
+    --shadow-soft:0 14px 28px -16px rgba(0,0,0,.18);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{background:var(--cream-2);color:var(--ink);font-family:'Inter',-apple-system,BlinkMacSystemFont,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+  img{max-width:100%;display:block}
+  a{color:inherit;text-decoration:none}
+  button{font-family:inherit;cursor:pointer}
+  .serif{font-family:'EB Garamond',Georgia,serif;font-weight:600;letter-spacing:-.005em}
+  .wrap{max-width:1200px;margin:0 auto;padding:0 28px}
+  .eyebrow{font-size:.72rem;letter-spacing:.24em;text-transform:uppercase;color:var(--sage);font-weight:600;display:inline-block}
+
+  /* === Top utility bar === */
+  .util{background:var(--ink-deep);color:#d4d4d4;font-size:.82rem}
+  .util .wrap{display:flex;justify-content:space-between;align-items:center;padding:10px 28px;flex-wrap:wrap;gap:10px}
+  .util .left{display:flex;gap:22px;align-items:center}
+  .util .left span{display:flex;align-items:center;gap:7px}
+  .util .right{display:flex;gap:18px;align-items:center}
+  .util .stars{color:#e0c378}
+  .util a:hover{color:#fff}
+  .dot{width:6px;height:6px;border-radius:50%;background:#7eb87e;box-shadow:0 0 0 4px rgba(126,184,126,.18)}
+
+  /* === Header === */
+  header.nav{position:sticky;top:0;z-index:50;background:rgba(250,246,236,.95);backdrop-filter:saturate(160%) blur(10px);border-bottom:1px solid var(--line)}
+  .nav-row{display:flex;align-items:center;justify-content:space-between;padding:18px 0;gap:24px}
+  .logo{display:flex;align-items:center;gap:14px;flex-shrink:0}
+  .logo-mark{width:46px;height:46px;border-radius:2px;background:var(--ink);display:flex;align-items:center;justify-content:center;color:var(--cream);font-family:'EB Garamond',serif;font-weight:700;font-size:1.35rem;letter-spacing:.02em}
+  .logo-text{display:flex;flex-direction:column;line-height:1.05}
+  .logo-text .a{font-family:'EB Garamond',serif;font-size:1.4rem;font-weight:700;color:var(--ink);letter-spacing:-.005em}
+  .logo-text .b{font-size:.64rem;letter-spacing:.26em;color:var(--muted);text-transform:uppercase;margin-top:4px}
+  nav ul{list-style:none;display:flex;gap:30px}
+  nav a{font-size:.92rem;font-weight:500;color:var(--ink-2);position:relative;transition:color .2s}
+  nav a:hover{color:var(--sage)}
+  .nav-cta{display:flex;align-items:center;gap:16px}
+  .phone-pill{display:flex;align-items:center;gap:10px;color:var(--ink)}
+  .phone-pill .ic{width:34px;height:34px;border-radius:50%;background:var(--cream);display:flex;align-items:center;justify-content:center;color:var(--sage)}
+  .phone-pill .lbl{font-size:.66rem;text-transform:uppercase;letter-spacing:.18em;color:var(--muted);font-weight:600;line-height:1;display:block}
+  .phone-pill .num{font-family:'EB Garamond',serif;font-size:1.2rem;font-weight:700;letter-spacing:.005em;display:block;margin-top:2px;color:var(--ink)}
+  .btn{display:inline-flex;align-items:center;gap:10px;padding:13px 22px;border-radius:2px;font-weight:600;font-size:.9rem;letter-spacing:.02em;transition:transform .25s ease, background .25s ease, box-shadow .25s ease;cursor:pointer;border:0;white-space:nowrap;text-decoration:none}
+  .btn-primary{background:var(--ink);color:#fff}
+  .btn-primary:hover{background:var(--ink-2);transform:translateY(-1px)}
+  .btn-sage{background:var(--sage);color:#fff;box-shadow:0 10px 24px -12px rgba(74,93,74,.55)}
+  .btn-sage:hover{background:var(--sage-2);transform:translateY(-1px)}
+  .btn-ghost{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.4)}
+  .btn-ghost:hover{background:rgba(255,255,255,.08)}
+  .btn-line{background:transparent;color:var(--ink);border:1px solid var(--ink)}
+  .btn-line:hover{background:var(--ink);color:#fff}
+
+  /* === Hero === */
+  .hero{position:relative;background:var(--ink-deep);color:#fff;overflow:hidden}
+  .hero::before{content:"";position:absolute;inset:0;background:
+    radial-gradient(900px 600px at 85% 25%, rgba(138,157,138,.18), transparent 60%),
+    linear-gradient(180deg, rgba(17,17,17,.4) 0%, rgba(17,17,17,.78) 100%);
+    z-index:2;pointer-events:none}
+  .hero-grid{position:relative;z-index:3;display:grid;grid-template-columns:1.05fr .95fr;gap:64px;align-items:center;padding:96px 0 110px}
+  .hero h1{font-family:'EB Garamond',serif;font-weight:500;font-size:clamp(2.3rem,4.6vw,4rem);line-height:1.08;letter-spacing:-.01em;margin:20px 0 24px;color:#f7f3e8}
+  .hero h1 em{font-style:italic;color:#d6c9a8;font-weight:500}
+  .hero p.lede{font-size:1.05rem;color:#cfcfcf;max-width:540px;margin-bottom:36px;line-height:1.7}
+  .hero-ctas{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:44px}
+  .hero-trust{display:flex;gap:40px;flex-wrap:wrap;padding-top:32px;border-top:1px solid rgba(255,255,255,.13)}
+  .hero-trust .t{display:flex;flex-direction:column;gap:4px}
+  .hero-trust .n{font-family:'EB Garamond',serif;font-size:2rem;font-weight:600;color:#e8dcc0;line-height:1;letter-spacing:-.005em}
+  .hero-trust .l{font-size:.74rem;color:#a8a8a8;letter-spacing:.1em;text-transform:uppercase}
+
+  .hero-visual{position:relative;height:560px}
+  .hv-main{position:absolute;inset:0;border-radius:2px;overflow:hidden;box-shadow:var(--shadow);background:#222}
+  .hv-main img{width:100%;height:100%;object-fit:cover;opacity:.95}
+  .hv-frame{position:absolute;inset:-14px;border:1px solid rgba(138,157,138,.32);border-radius:3px;pointer-events:none}
+  .hv-badge{position:absolute;left:-30px;bottom:46px;background:#fff;color:var(--ink);padding:18px 22px;border-radius:2px;box-shadow:0 24px 40px -20px rgba(0,0,0,.4);max-width:240px;z-index:4}
+  .hv-badge .stars{color:#c69a3a;font-size:1.05rem;letter-spacing:.08em}
+  .hv-badge .big{font-family:'EB Garamond',serif;font-size:1.55rem;font-weight:700;margin-top:4px;display:flex;align-items:baseline;gap:8px}
+  .hv-badge .big small{font-family:'Inter',sans-serif;font-size:.66rem;color:var(--muted);font-weight:500;letter-spacing:.1em;text-transform:uppercase}
+  .hv-badge .src{font-size:.76rem;color:var(--muted);margin-top:4px}
+
+  /* === Trust band === */
+  .band{background:var(--cream);padding:38px 0;border-bottom:1px solid var(--line)}
+  .band .wrap{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:32px;align-items:center}
+  .band .pitch{font-family:'EB Garamond',serif;font-size:1.25rem;line-height:1.4;color:var(--ink);font-style:italic;font-weight:500}
+  .band .cell{display:flex;flex-direction:column;gap:4px;padding-left:24px;border-left:1px solid var(--line-2)}
+  .band .num{font-family:'EB Garamond',serif;font-size:1.7rem;font-weight:700;color:var(--ink);line-height:1}
+  .band .lbl{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:600;margin-top:2px}
+
+  /* === Section heads === */
+  section.boutique,section.practice,section.process,section.testi,section.contact{padding:104px 0}
+  section.boutique{background:var(--cream-2)}
+  .section-head{max-width:680px;margin:0 auto 60px;text-align:center}
+  .section-head h2{font-family:'EB Garamond',serif;font-size:clamp(2rem,3.4vw,2.85rem);font-weight:600;color:var(--ink);line-height:1.14;margin:14px 0 16px;letter-spacing:-.01em}
+  .section-head p{color:var(--muted);font-size:1.02rem;line-height:1.7}
+
+  /* === Why boutique === */
+  .boutique-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:72px;align-items:center}
+  .boutique-img{position:relative;height:540px;border-radius:2px;overflow:hidden;box-shadow:var(--shadow)}
+  .boutique-img img{width:100%;height:100%;object-fit:cover}
+  .boutique-img .stamp{position:absolute;left:24px;bottom:24px;background:rgba(17,17,17,.92);color:#fff;padding:20px 24px;border-radius:2px;border-left:3px solid var(--sage-soft);max-width:300px}
+  .boutique-img .stamp .lbl{font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;color:#c0c9bf;font-weight:600;margin-bottom:6px}
+  .boutique-img .stamp .txt{font-family:'EB Garamond',serif;font-size:1.2rem;font-weight:500;line-height:1.35}
+  .boutique-copy h2{font-family:'EB Garamond',serif;font-size:clamp(2rem,3.2vw,2.7rem);color:var(--ink);font-weight:600;line-height:1.14;margin:14px 0 22px;letter-spacing:-.01em}
+  .boutique-copy h2 em{font-style:italic;color:var(--sage);font-weight:500}
+  .boutique-copy p{color:var(--muted);font-size:1.02rem;line-height:1.75;margin-bottom:16px;max-width:520px}
+  .b-list{margin-top:28px;display:flex;flex-direction:column;gap:18px}
+  .b-list .row{display:flex;gap:16px;align-items:flex-start}
+  .b-list .ic{flex-shrink:0;width:36px;height:36px;border-radius:50%;background:var(--cream);color:var(--sage);display:flex;align-items:center;justify-content:center;margin-top:2px;border:1px solid var(--line-2)}
+  .b-list h4{font-family:'EB Garamond',serif;font-size:1.18rem;font-weight:600;color:var(--ink);margin-bottom:3px}
+  .b-list p{color:var(--muted);font-size:.94rem;line-height:1.6;margin:0;max-width:480px}
+
+  /* === Practice areas === */
+  section.practice{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .pa-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+  .pa-card{position:relative;background:var(--cream-2);border:1px solid var(--line);border-radius:2px;overflow:hidden;display:flex;flex-direction:column;transition:transform .3s ease, box-shadow .3s ease, border-color .3s ease}
+  .pa-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-soft);border-color:var(--sage-soft)}
+  .pa-img{aspect-ratio:4/3;overflow:hidden;background:#222}
+  .pa-img img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+  .pa-card:hover .pa-img img{transform:scale(1.04)}
+  .pa-body{padding:26px 26px 28px}
+  .pa-card h3{font-family:'EB Garamond',serif;font-size:1.45rem;font-weight:600;color:var(--ink);margin-bottom:8px;letter-spacing:-.005em}
+  .pa-card p{color:var(--muted);font-size:.94rem;line-height:1.65}
+  .pa-card .link{margin-top:16px;display:inline-flex;align-items:center;gap:8px;color:var(--ink);font-weight:600;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase}
+  .pa-card .link::after{content:"→";color:var(--sage);transition:transform .25s;font-size:1rem}
+  .pa-card:hover .link::after{transform:translateX(4px)}
+
+  /* === Process === */
+  section.process{background:var(--cream)}
+  .process-grid{display:grid;grid-template-columns:1fr 1.05fr;gap:72px;align-items:center}
+  .process-img{position:relative;height:520px;border-radius:2px;overflow:hidden;box-shadow:var(--shadow)}
+  .process-img img{width:100%;height:100%;object-fit:cover}
+  .process h2{font-family:'EB Garamond',serif;font-size:clamp(2rem,3.2vw,2.7rem);color:var(--ink);font-weight:600;line-height:1.14;margin:14px 0 22px;letter-spacing:-.01em}
+  .process p.intro{color:var(--muted);font-size:1.02rem;margin-bottom:36px;max-width:500px;line-height:1.7}
+  .steps{display:flex;flex-direction:column;gap:24px}
+  .step{display:flex;gap:22px;align-items:flex-start}
+  .step .nrm{flex-shrink:0;width:50px;height:50px;border-radius:50%;background:#fff;color:var(--ink);font-family:'EB Garamond',serif;font-size:1.45rem;font-weight:700;display:flex;align-items:center;justify-content:center;border:1px solid var(--sage-soft)}
+  .step h4{font-family:'EB Garamond',serif;font-size:1.32rem;font-weight:600;color:var(--ink);margin-bottom:5px;letter-spacing:-.005em}
+  .step p{color:var(--muted);font-size:.95rem;line-height:1.65;max-width:480px}
+
+  /* === Testimonials === */
+  section.testi{background:var(--cream-2)}
+  .testi-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:50px}
+  .testi-card{background:#fff;border:1px solid var(--line);padding:36px 30px 30px;border-radius:2px;display:flex;flex-direction:column;gap:16px;position:relative}
+  .testi-card::before{content:"\201C";position:absolute;top:-22px;left:24px;font-family:'EB Garamond',serif;font-size:4.5rem;color:var(--sage);line-height:1;font-weight:700}
+  .testi-card .stars{color:#c69a3a;font-size:1rem;letter-spacing:.1em}
+  .testi-card .q{font-family:'EB Garamond',serif;font-size:1.15rem;color:var(--ink);line-height:1.5;font-weight:500}
+  .testi-card .by{display:flex;align-items:center;gap:12px;margin-top:auto;padding-top:14px;border-top:1px solid var(--line)}
+  .testi-card .src-tag{display:inline-flex;align-items:center;gap:8px;font-size:.78rem;color:var(--muted);font-weight:500}
+  .testi-card .src-tag b{color:var(--ink);font-weight:600}
+
+  .review-chip{display:inline-flex;align-items:center;gap:14px;background:#fff;border:1px solid var(--line);padding:13px 22px;border-radius:60px;box-shadow:var(--shadow-soft);margin-bottom:16px}
+  .review-chip .g{font-weight:700;color:#4285f4;font-family:'EB Garamond',serif;font-size:1.1rem}
+  .review-chip .stars{color:#c69a3a}
+  .review-chip .rev{font-size:.84rem;color:var(--muted)}
+  .review-chip .rev b{color:var(--ink)}
+
+  /* === Contact === */
+  section.contact{background:var(--ink-deep);color:#fff;position:relative;overflow:hidden}
+  section.contact::before{content:"";position:absolute;inset:0;background:
+    radial-gradient(800px 400px at 85% 30%, rgba(138,157,138,.12), transparent 60%),
+    radial-gradient(700px 400px at 5% 100%, rgba(138,157,138,.06), transparent 60%);pointer-events:none}
+  .contact-grid{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start}
+  .contact-copy .eyebrow{color:var(--sage-soft)}
+  .contact-copy h2{font-family:'EB Garamond',serif;font-size:clamp(2.1rem,3.8vw,3.2rem);font-weight:600;line-height:1.1;margin:14px 0 22px;letter-spacing:-.01em;color:#f7f3e8}
+  .contact-copy h2 em{color:#d6c9a8;font-style:italic;font-weight:500}
+  .contact-copy p{color:#bcbcbc;font-size:1rem;max-width:480px;margin-bottom:32px;line-height:1.7}
+  .contact-stats{display:flex;flex-direction:column;gap:20px;margin-top:8px}
+  .contact-stats .row{display:flex;align-items:flex-start;gap:14px;padding-bottom:20px;border-bottom:1px solid rgba(255,255,255,.1)}
+  .contact-stats .row:last-child{border:0}
+  .contact-stats .ic{width:38px;height:38px;border-radius:50%;background:rgba(138,157,138,.18);color:#c5d2c5;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:2px}
+  .contact-stats .row b{color:#fff;display:block;margin-bottom:2px;font-weight:600;font-size:.98rem}
+  .contact-stats .row span{color:#a8a8a8;font-size:.9rem;line-height:1.55}
+  .contact-stats .row a{color:#fff;border-bottom:1px solid rgba(255,255,255,.3);padding-bottom:1px}
+  .contact-stats .row a:hover{border-color:#fff}
+
+  .form-card{background:#fff;color:var(--ink);padding:40px 36px;border-radius:3px;box-shadow:var(--shadow);position:relative}
+  .form-card .ribbon{position:absolute;top:-14px;left:36px;background:var(--sage);color:#fff;padding:6px 14px;border-radius:2px;font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;font-weight:700}
+  .form-card h3{font-family:'EB Garamond',serif;font-size:1.7rem;font-weight:600;color:var(--ink);margin:8px 0 6px;letter-spacing:-.005em}
+  .form-card .sub{color:var(--muted);font-size:.92rem;margin-bottom:24px;line-height:1.55}
+  .field{margin-bottom:14px}
+  .field label{display:block;font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);font-weight:600;margin-bottom:6px}
+  .field input,.field textarea,.field select{width:100%;border:1px solid var(--line);background:#fbfaf6;padding:13px 14px;border-radius:2px;font-family:inherit;font-size:.95rem;color:var(--ink);transition:border-color .2s, background .2s}
+  .field input:focus,.field textarea:focus,.field select:focus{outline:0;border-color:var(--sage);background:#fff}
+  .field textarea{min-height:96px;resize:vertical}
+  .row2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .form-card .btn{width:100%;justify-content:center;margin-top:10px;padding:16px;background:var(--ink)}
+  .form-card .btn:hover{background:var(--ink-2)}
+  .form-card .fine{font-size:.74rem;color:var(--muted);margin-top:14px;text-align:center;line-height:1.5}
+
+  .form-success{display:none;text-align:center;padding:32px 8px 8px}
+  .form-success.visible{display:block}
+  .form-success .ico{width:60px;height:60px;border-radius:50%;background:var(--cream);color:var(--sage);display:flex;align-items:center;justify-content:center;margin:0 auto 18px}
+  .form-success h3{font-family:'EB Garamond',serif;font-size:1.6rem;font-weight:600;color:var(--ink);margin-bottom:8px}
+  .form-success p{color:var(--muted);font-size:.96rem;line-height:1.6;margin-bottom:24px;max-width:340px;margin-left:auto;margin-right:auto}
+  .form-success .ph{display:inline-flex;align-items:center;gap:8px;font-family:'EB Garamond',serif;font-size:1.35rem;font-weight:700;color:var(--ink);padding:10px 20px;border:1px solid var(--line-2);border-radius:60px}
+
+  /* === Footer === */
+  footer{background:#0a0a0a;color:#a8a8a8;padding:64px 0 30px}
+  .foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:50px;padding-bottom:44px;border-bottom:1px solid rgba(255,255,255,.08)}
+  footer h5{font-family:'EB Garamond',serif;font-size:1.05rem;color:#fff;font-weight:600;margin-bottom:18px;letter-spacing:.005em}
+  footer .col p,footer .col li{font-size:.88rem;line-height:1.75;color:#a8a8a8}
+  footer .col ul{list-style:none}
+  footer .col a:hover{color:var(--sage-soft)}
+  .foot-logo{display:flex;align-items:center;gap:12px;margin-bottom:18px}
+  .foot-logo .t{font-family:'EB Garamond',serif;font-size:1.35rem;color:#fff;font-weight:700}
+  .foot-bottom{display:flex;justify-content:space-between;padding-top:24px;font-size:.8rem;color:#666;flex-wrap:wrap;gap:14px}
+  .foot-bottom .disc{max-width:680px;line-height:1.6}
+
+  /* === Tablet === */
+  @media (max-width: 980px){
+    .wrap{padding:0 22px}
+    .hero-grid{grid-template-columns:1fr;gap:44px;padding:64px 0 76px}
+    .hero h1{font-size:2.5rem}
+    .hero-visual{height:380px}
+    .hv-badge{left:0;bottom:-22px;max-width:200px;padding:14px 18px}
+    .hv-badge .big{font-size:1.3rem}
+    .band .wrap{grid-template-columns:1fr 1fr;gap:24px 18px}
+    .band .pitch{grid-column:1/-1}
+    .band .cell{padding-left:18px}
+    .pa-grid,.testi-grid{grid-template-columns:1fr;gap:18px}
+    .boutique-grid,.process-grid{grid-template-columns:1fr;gap:44px}
+    .boutique-img,.process-img{height:420px}
+    .contact-grid{grid-template-columns:1fr;gap:44px}
+    .foot-grid{grid-template-columns:1fr 1fr;gap:30px}
+    nav{display:none}
+    .util .left span:nth-child(n+2){display:none}
+    .util .left{gap:14px}
+    section.boutique,section.practice,section.process,section.testi,section.contact{padding:72px 0}
+    .section-head{margin-bottom:40px}
+  }
+
+  /* === Mobile === */
+  @media (max-width:560px){
+    .wrap{padding:0 18px}
+    .util .wrap{padding:8px 18px;font-size:.72rem}
+    .util .right{display:none}
+    .nav-row{padding:14px 0;gap:10px}
+    .logo-mark{width:40px;height:40px;font-size:1.18rem}
+    .logo-text .a{font-size:1.18rem}
+    .logo-text .b{font-size:.58rem;letter-spacing:.22em}
+    .nav-cta .phone-pill{display:none}
+    .nav-cta .btn{padding:10px 14px;font-size:.78rem}
+    .hero-grid{padding:48px 0 60px;gap:36px}
+    .hero h1{font-size:2.1rem;margin:14px 0 18px}
+    .hero p.lede{font-size:.97rem;margin-bottom:28px}
+    .hero-ctas{flex-direction:column;gap:10px;margin-bottom:32px}
+    .hero-ctas .btn{width:100%;justify-content:center}
+    .hero-trust{gap:22px;padding-top:24px}
+    .hero-trust .t{flex:1;min-width:90px}
+    .hero-trust .n{font-size:1.65rem}
+    .hero-trust .l{font-size:.68rem}
+    .hero-visual{height:300px}
+    .hv-badge{left:auto;right:0;bottom:-18px;max-width:170px;padding:12px 14px}
+    .hv-badge .big{font-size:1.15rem}
+    .band{padding:28px 0}
+    .band .wrap{grid-template-columns:1fr 1fr;gap:20px 14px}
+    .band .pitch{font-size:1.08rem}
+    .band .num{font-size:1.4rem}
+    .band .lbl{font-size:.66rem}
+    section.boutique,section.practice,section.process,section.testi,section.contact{padding:58px 0}
+    .section-head{margin-bottom:32px}
+    .section-head h2{font-size:1.75rem}
+    .pa-body{padding:22px 22px 26px}
+    .pa-card h3{font-size:1.3rem}
+    .boutique-img,.process-img{height:300px}
+    .boutique-img .stamp{left:16px;right:16px;bottom:16px;padding:16px 18px;max-width:none}
+    .boutique-copy h2,.process h2{font-size:1.75rem}
+    .step{gap:16px}
+    .step .nrm{width:44px;height:44px;font-size:1.2rem}
+    .step h4{font-size:1.15rem}
+    .testi-card{padding:30px 22px 24px}
+    .testi-card .q{font-size:1.02rem}
+    .contact-copy h2{font-size:1.85rem}
+    .contact-copy p{font-size:.97rem}
+    .form-card{padding:32px 22px}
+    .form-card h3{font-size:1.45rem}
+    .row2{grid-template-columns:1fr;gap:0}
+    .foot-grid{grid-template-columns:1fr;gap:32px;padding-bottom:36px}
+    .foot-bottom{flex-direction:column;align-items:flex-start;gap:10px;font-size:.74rem}
+    footer{padding:48px 0 24px}
+  }
+</style>
+</head>
+<body>
+
+<!-- Utility bar -->
+<div class="util">
+  <div class="wrap">
+    <div class="left">
+      <span><span class="dot"></span> Confidential case reviews · 24/7</span>
+      <span>Houston · Texas</span>
+      <span>No fee unless we recover</span>
+    </div>
+    <div class="right">
+      <span><span class="stars">★★★★★</span> 5.0 · 81 Google reviews</span>
+      <a href="mailto:info@gsinjuryfirm.com">info@gsinjuryfirm.com</a>
+    </div>
+  </div>
+</div>
+
+<!-- Sticky header -->
+<header class="nav">
+  <div class="wrap nav-row">
+    <a class="logo" href="#">
+      <div class="logo-mark">GS</div>
+      <div class="logo-text">
+        <span class="a">Greenberg Streich</span>
+        <span class="b">Injury Lawyers · Houston</span>
+      </div>
+    </a>
+    <nav>
+      <ul>
+        <li><a href="#approach">Our Approach</a></li>
+        <li><a href="#practice">Practice Areas</a></li>
+        <li><a href="#process">Process</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="nav-cta">
+      <a class="phone-pill" href="tel:+18325833471">
+        <span class="ic">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        </span>
+        <span>
+          <span class="lbl">Direct line</span>
+          <span class="num">(832) 583-3471</span>
+        </span>
+      </a>
+      <a class="btn btn-sage" href="#contact">Request a case review</a>
+    </div>
+  </div>
+</header>
+
+<!-- Hero -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-text">
+      <span class="eyebrow" style="color:#c5d2c5">A Houston Personal Injury Boutique</span>
+      <h1>Selective representation. <em>Personal attention.</em> Serious results for the injured.</h1>
+      <p class="lede">Greenberg Streich is a boutique trial firm taking a deliberately small number of personal injury cases in Houston. When you call, you reach an attorney — not an intake mill. Every file gets the time it deserves.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-sage" href="#contact">Request a confidential case review</a>
+        <a class="btn btn-ghost" href="tel:+18325833471">Call (832) 583-3471</a>
+      </div>
+      <div class="hero-trust">
+        <div class="t"><span class="n">5.0 ★</span><span class="l">Google rated · 81 reviews</span></div>
+        <div class="t"><span class="n">Boutique</span><span class="l">Selective caseload</span></div>
+        <div class="t"><span class="n">$0</span><span class="l">No fee unless we recover</span></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hv-main">
+        <img src="assets/hero.jpg" alt="Quiet, sunlit Houston law office interior" loading="eager">
+      </div>
+      <div class="hv-frame"></div>
+      <div class="hv-badge">
+        <div class="stars">★★★★★</div>
+        <div class="big">5.0 <small>Google rating</small></div>
+        <div class="src">From 81 verified reviews</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Trust band -->
+<section class="band">
+  <div class="wrap">
+    <div class="pitch">"A small firm by design — so every case gets a partner-level lawyer, not a paralegal queue."</div>
+    <div class="cell"><div class="num">5.0 ★</div><div class="lbl">Average client rating</div></div>
+    <div class="cell"><div class="num">81</div><div class="lbl">Google reviews</div></div>
+    <div class="cell"><div class="num">24/7</div><div class="lbl">Direct attorney line</div></div>
+  </div>
+</section>
+
+<!-- Why boutique -->
+<section class="boutique" id="approach">
+  <div class="wrap boutique-grid">
+    <div class="boutique-img">
+      <img src="assets/office.jpg" alt="Quiet law office reading room with leather chairs and warm window light">
+      <div class="stamp">
+        <div class="lbl">Our approach</div>
+        <div class="txt">"We turn away more cases than we accept — so the ones we take get everything we have."</div>
+      </div>
+    </div>
+    <div class="boutique-copy">
+      <span class="eyebrow">Why a boutique firm</span>
+      <h2>A small caseload is not a limitation — <em>it's the strategy.</em></h2>
+      <p>The biggest personal injury firms run on volume. Settlements happen fast, files move through paralegals, and clients rarely meet the lawyer on the billboard. We don't work that way.</p>
+      <p>Greenberg Streich takes a carefully limited number of cases each year. When you sign with us, you get direct access to the attorney handling your matter — not a case manager, not a portal, not a 1-800 line.</p>
+      <div class="b-list">
+        <div class="row">
+          <div class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></div>
+          <div><h4>Direct attorney contact</h4><p>Your lawyer's cell phone, not a switchboard. Updates by name, not template emails.</p></div>
+        </div>
+        <div class="row">
+          <div class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></div>
+          <div><h4>Selective intake</h4><p>If we don't believe we can move the needle on your case, we'll say so on the first call.</p></div>
+        </div>
+        <div class="row">
+          <div class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></div>
+          <div><h4>Trial-ready from day one</h4><p>We prepare every file as if it's going to a jury. Insurers settle differently when they know you mean it.</p></div>
+        </div>
+        <div class="row">
+          <div class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></div>
+          <div><h4>Contingency representation</h4><p>You pay nothing up front and nothing at all unless we recover compensation for you.</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Practice areas -->
+<section class="practice" id="practice">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">What we handle</span>
+      <h2>A focused practice in serious-injury matters.</h2>
+      <p>We accept cases where the injury is significant and the path to recovery is real. Every matter is staffed by the same attorney who answers your first call.</p>
+    </div>
+    <div class="pa-grid">
+
+      <div class="pa-card">
+        <div class="pa-img"><img src="assets/auto.jpg" alt="Houston intersection at dusk after a collision" loading="lazy"></div>
+        <div class="pa-body">
+          <h3>Auto Collisions</h3>
+          <p>Rear-end, intersection, and highway crashes. We work directly with the at-fault driver's carrier so you can focus on getting better.</p>
+          <span class="link">Learn more</span>
+        </div>
+      </div>
+
+      <div class="pa-card">
+        <div class="pa-img"><img src="assets/truck.jpg" alt="Eighteen-wheeler on a Texas highway" loading="lazy"></div>
+        <div class="pa-body">
+          <h3>Truck & 18-Wheeler</h3>
+          <p>Commercial truck cases involve federal regulations, black-box data, and corporate insurers — we move quickly to preserve evidence.</p>
+          <span class="link">Learn more</span>
+        </div>
+      </div>
+
+      <div class="pa-card">
+        <div class="pa-img"><img src="assets/workplace.jpg" alt="Construction worker on a Houston site" loading="lazy"></div>
+        <div class="pa-body">
+          <h3>Workplace Injuries</h3>
+          <p>Construction-site falls, oilfield incidents, warehouse injuries. Third-party claims often pay more than workers' comp alone.</p>
+          <span class="link">Learn more</span>
+        </div>
+      </div>
+
+      <div class="pa-card">
+        <div class="pa-img"><img src="assets/premises.jpg" alt="Building lobby with polished floors" loading="lazy"></div>
+        <div class="pa-body">
+          <h3>Premises Liability</h3>
+          <p>Slips, falls, unsafe parking lots, negligent security. Property owners owe a duty of care — when they breach it, you have a claim.</p>
+          <span class="link">Learn more</span>
+        </div>
+      </div>
+
+      <div class="pa-card">
+        <div class="pa-img"><img src="assets/catastrophic.jpg" alt="Hospital corridor in soft daylight" loading="lazy"></div>
+        <div class="pa-body">
+          <h3>Catastrophic Injury</h3>
+          <p>Spinal cord, traumatic brain, severe burn, and amputation cases. These files require expert teams — we bring them in from day one.</p>
+          <span class="link">Learn more</span>
+        </div>
+      </div>
+
+      <div class="pa-card">
+        <div class="pa-img"><img src="assets/wrongful.jpg" alt="Quiet memorial setting" loading="lazy"></div>
+        <div class="pa-body">
+          <h3>Wrongful Death</h3>
+          <p>The loss of a loved one is devastating. We pursue these cases with discretion, compassion, and uncompromising preparation.</p>
+          <span class="link">Learn more</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Process -->
+<section class="process" id="process">
+  <div class="wrap process-grid">
+    <div class="process-img">
+      <img src="assets/process.jpg" alt="Attorney reviewing case documents at a desk">
+    </div>
+    <div>
+      <span class="eyebrow">What to expect</span>
+      <h2>Three steps from first call to resolution.</h2>
+      <p class="intro">No paperwork before you're ready. No commitment on the first call. Just a candid conversation with an attorney who has handled cases like yours.</p>
+      <div class="steps">
+        <div class="step">
+          <div class="nrm">01</div>
+          <div>
+            <h4>A private conversation</h4>
+            <p>Tell us what happened. Twenty minutes by phone or in person — at your home, hospital room, or our office. No retainer, no obligation.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="nrm">02</div>
+          <div>
+            <h4>An honest assessment</h4>
+            <p>If the case is right for us, we take it on contingency and explain exactly what comes next. If it isn't, we'll tell you and point you somewhere better.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="nrm">03</div>
+          <div>
+            <h4>Prepared for trial — built to settle</h4>
+            <p>Investigators, medical records, expert witnesses, insurance negotiations. We prepare every case as if a jury will see it.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Testimonials -->
+<section class="testi" id="reviews">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="review-chip">
+        <span class="g">Google</span>
+        <span class="stars">★★★★★</span>
+        <span class="rev"><b>5.0</b> from 81 verified reviews</span>
+      </div>
+      <h2>What clients tell us afterwards.</h2>
+      <p>Selected from verified Google reviews. Identifying details have been generalized.</p>
+    </div>
+    <div class="testi-grid">
+
+      <div class="testi-card">
+        <div class="stars">★★★★★</div>
+        <div class="q">"They returned every phone call themselves. After dealing with two bigger firms, that alone changed how I felt about the whole process."</div>
+        <div class="by">
+          <div class="src-tag">— <b>Verified Google reviewer</b> · Houston, TX</div>
+        </div>
+      </div>
+
+      <div class="testi-card">
+        <div class="stars">★★★★★</div>
+        <div class="q">"Honest from the first conversation. They told me what was realistic, what wasn't, and walked me through every decision."</div>
+        <div class="by">
+          <div class="src-tag">— <b>Verified Google reviewer</b> · Houston, TX</div>
+        </div>
+      </div>
+
+      <div class="testi-card">
+        <div class="stars">★★★★★</div>
+        <div class="q">"Boutique firm in the best sense — careful, prepared, and genuinely on your side. The kind of representation you actually want after a serious accident."</div>
+        <div class="by">
+          <div class="src-tag">— <b>Verified Google reviewer</b> · Houston, TX</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Contact -->
+<section class="contact" id="contact">
+  <div class="wrap contact-grid">
+    <div class="contact-copy">
+      <span class="eyebrow">Request a case review</span>
+      <h2>Tell us what happened — <em>in confidence.</em></h2>
+      <p>Initial reviews are free and confidential. We'll respond personally, usually the same day. If your matter is urgent, call our direct line below.</p>
+      <div class="contact-stats">
+        <div class="row">
+          <div class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div>
+          <div><b>Direct attorney line</b><span><a href="tel:+18325833471">(832) 583-3471</a> · available 24/7</span></div>
+        </div>
+        <div class="row">
+          <div class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2zM22 6l-10 7L2 6"/></svg></div>
+          <div><b>Email</b><span><a href="mailto:info@gsinjuryfirm.com">info@gsinjuryfirm.com</a></span></div>
+        </div>
+        <div class="row">
+          <div class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+          <div><b>Houston, Texas</b><span>By appointment · same-day visits available for serious injuries</span></div>
+        </div>
+        <div class="row">
+          <div class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div>
+          <div><b>Typical response</b><span>Same business day — most weekday inquiries within two hours</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="form-card">
+      <span class="ribbon">Confidential</span>
+      <form id="caseForm" novalidate>
+        <h3>Request a case review</h3>
+        <p class="sub">No retainer. No obligation. Reviewed personally by an attorney, usually the same day.</p>
+        <div class="row2">
+          <div class="field"><label for="fn">First name</label><input id="fn" name="fn" required></div>
+          <div class="field"><label for="ln">Last name</label><input id="ln" name="ln" required></div>
+        </div>
+        <div class="row2">
+          <div class="field"><label for="ph">Phone</label><input id="ph" type="tel" name="ph" required></div>
+          <div class="field"><label for="em">Email</label><input id="em" type="email" name="em" required></div>
+        </div>
+        <div class="field">
+          <label for="type">Type of matter</label>
+          <select id="type" name="type">
+            <option>Auto collision</option>
+            <option>Truck or 18-wheeler</option>
+            <option>Workplace injury</option>
+            <option>Premises liability</option>
+            <option>Catastrophic injury</option>
+            <option>Wrongful death</option>
+            <option>Not sure — let's discuss</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="msg">Briefly, what happened?</label>
+          <textarea id="msg" name="msg" placeholder="A sentence or two is enough — we'll follow up by phone."></textarea>
+        </div>
+        <button class="btn" type="submit">Request my confidential review</button>
+        <p class="fine">Submitting this form does not create an attorney–client relationship. Information is treated as confidential.</p>
+      </form>
+      <div class="form-success" id="caseSuccess">
+        <div class="ico"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></div>
+        <h3>Thank you — we have it.</h3>
+        <p>An attorney will review your note and call you back personally, usually the same business day. If it's urgent, please call our direct line:</p>
+        <div class="ph">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          (832) 583-3471
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="col">
+        <div class="foot-logo">
+          <div class="logo-mark" style="width:40px;height:40px;font-size:1.1rem">GS</div>
+          <span class="t">Greenberg Streich</span>
+        </div>
+        <p>A boutique personal injury trial firm serving Houston and surrounding Texas communities. Selective representation, direct attorney contact, five-star Google rating.</p>
+      </div>
+      <div class="col">
+        <h5>Practice</h5>
+        <ul>
+          <li><a href="#practice">Auto Collisions</a></li>
+          <li><a href="#practice">Truck &amp; 18-Wheeler</a></li>
+          <li><a href="#practice">Workplace Injuries</a></li>
+          <li><a href="#practice">Premises Liability</a></li>
+          <li><a href="#practice">Catastrophic Injury</a></li>
+          <li><a href="#practice">Wrongful Death</a></li>
+        </ul>
+      </div>
+      <div class="col">
+        <h5>Firm</h5>
+        <ul>
+          <li><a href="#approach">Our Approach</a></li>
+          <li><a href="#process">Process</a></li>
+          <li><a href="#reviews">Client Reviews</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="col">
+        <h5>Contact</h5>
+        <ul>
+          <li><a href="tel:+18325833471">(832) 583-3471</a></li>
+          <li><a href="mailto:info@gsinjuryfirm.com">info@gsinjuryfirm.com</a></li>
+          <li>Houston, Texas · by appointment</li>
+          <li>Confidential reviews · 24/7</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© <span id="yr"></span> Greenberg Streich Injury Lawyers. All rights reserved.</span>
+      <span class="disc">This website is for informational purposes only and does not constitute legal advice. Communication through this site does not create an attorney–client relationship. Prior results do not guarantee a similar outcome.</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('yr').textContent = new Date().getFullYear();
+  var form = document.getElementById('caseForm');
+  var success = document.getElementById('caseSuccess');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var fn = form.fn.value.trim();
+    var ln = form.ln.value.trim();
+    var ph = form.ph.value.trim();
+    var em = form.em.value.trim();
+    if(!fn || !ln || !ph || !em){
+      var firstInvalid = [form.fn, form.ln, form.ph, form.em].find(function(i){ return !i.value.trim(); });
+      if(firstInvalid){ firstInvalid.focus(); firstInvalid.style.borderColor = '#9c4747'; }
+      return;
+    }
+    form.style.display = 'none';
+    success.classList.add('visible');
+    success.scrollIntoView({behavior:'smooth', block:'center'});
+  });
+</script>
+
+</body>
+</html>
